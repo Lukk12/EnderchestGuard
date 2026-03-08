@@ -1,0 +1,20 @@
+name: EnderChestGuard
+version: 1.0.0
+main: de.enderchestguard.EnderChestGuard
+api-version: '1.21'
+description: Bans players who break Ender Chests they did not place
+author: EnderChestGuard
+
+commands:
+  ecg:
+    description: EnderChestGuard administration
+    usage: /ecg <reset|info|avoid> <player> [time]
+    permission: enderchestguard.admin
+
+permissions:
+  enderchestguard.admin:
+    description: Access to admin commands
+    default: op
+  enderchestguard.bypass:
+    description: Can break other players' Ender Chests without penalty
+    default: false

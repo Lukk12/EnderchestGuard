@@ -1,0 +1,22 @@
+# EnderChestGuard Configuration
+
+# Number of violations before ban
+max-violations: 3
+
+# Ban message (shown to the player)
+ban-message: "You have been permanently banned!\nReason: Ender Chest theft (3 violations)"
+
+# Warning messages per violation (1 = first violation, 2 = second, etc.)
+warning-messages:
+  1: "&cWarning 1/3: &eYou broke someone else's Ender Chest! At 3 violations you will be banned!"
+  2: "&cWarning 2/3: &eThis is your last chance! Next violation = permanent ban!"
+  3: "&4BANNED: &cYou have been permanently banned for Ender Chest theft!"
+
+# Broadcast when someone gets banned
+broadcast-on-ban: true
+broadcast-message: "&4[EnderChestGuard] &c{player} &4has been permanently banned for Ender Chest theft!"
+
+# Should the Ender Chest drop as an item on violation?
+# false = Ender Chest is destroyed (prevents theft)
+# true  = Ender Chest drops normally
+drop-on-violation: false
